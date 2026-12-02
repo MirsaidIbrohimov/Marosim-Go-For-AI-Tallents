@@ -22,7 +22,7 @@ Mijoz (USER) ilovasi: backend user API (`/api/v1/`) ustida ishlaydi, dizayn `UI 
 
 ## Server manzili
 
-Standart: `http://192.168.1.12:3002` (`start-lan.sh` dagi user paneli). Login ekranining pastidagi
+Standart: `http://192.168.1.10:3002` (`start-lan.sh` dagi user paneli). Login ekranining pastidagi
 **Server** tugmasi yoki Profil → Server orqali o'zgartiriladi (masalan `https://api.marosimgo.uz`).
 HTTP so'rovlar Capacitor native HTTP orqali ketadi — CORS sozlash shart emas.
 

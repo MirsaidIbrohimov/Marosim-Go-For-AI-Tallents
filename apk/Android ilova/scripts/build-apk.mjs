@@ -18,9 +18,9 @@ const isWin = process.platform === "win32";
 const env = { ...process.env, JAVA_HOME, ANDROID_HOME, ANDROID_SDK_ROOT: ANDROID_HOME };
 env.PATH = `${join(JAVA_HOME, "bin")}${isWin ? ";" : ":"}${env.PATH}`;
 
-// Yo'lda bo'sh joy bor ("apk android ilova"), shuning uchun gradlew'ni cwd orqali nisbiy chaqiramiz.
+// Yo'lda bo'sh joy bor ("Android ilova"), shuning uchun gradlew'ni cwd orqali nisbiy chaqiramiz.
 const args = ["assembleDebug", "--no-daemon", "--console=plain"];
-if (isWin) execFileSync("cmd.exe", ["/d", "/c", "gradlew.bat", ...args], { cwd: android, env, stdio: "inherit" });
+if (isWin) execFileSync("cmd.exe", ["/d", "/c", ".\\gradlew.bat", ...args], { cwd: android, env, stdio: "inherit" });
 else execFileSync("./gradlew", args, { cwd: android, env, stdio: "inherit" });
 
 const built = join(android, "app", "build", "outputs", "apk", "debug", "app-debug.apk");

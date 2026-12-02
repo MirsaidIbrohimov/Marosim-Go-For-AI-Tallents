@@ -8,7 +8,7 @@
  * - Tarmoq so'rovlari Capacitor native HTTP orqali ketadi, shuning uchun CORS muammo emas.
  */
 
-export const DEFAULT_SERVER = "http://192.168.1.12:3002";
+export const DEFAULT_SERVER = "http://192.168.1.10:3002";
 
 const store = {
   get(key) { try { return localStorage.getItem(key); } catch { return null; } },
