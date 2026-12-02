@@ -1,6 +1,4 @@
+# Faqat kutubxonalar va maxfiy sozlamalar git ga tushmaydi
 node_modules/
-www/assets/app.css
-www/assets/fonts/
-www/assets/fonts.css
-www/assets/logo.png
-android/local.properties
+.env
+.env.*
